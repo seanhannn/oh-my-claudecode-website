@@ -2,6 +2,31 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-11-26 v5.8.9 Sync + 4 New Resources
+
+**Version**: v5.7.30 → **v5.8.9** (EN hero badge, KO hero + footer). Tagline: "Jev effort routing · pstack skill suites · Bedrock/Vertex model routing" (v5.8.0 effort routing + pstack suites; v5.8.8–5.8.9 Bedrock/Vertex named-model routing).
+**Skill count**: `skills/` 47 → 84 (pstack suites and others) → site copy 45+ → **80+** (EN: JSON-LD ×2, FAQ ×2, stats, install demo; KO: stats, footer). Agents unchanged at 19.
+**Star fallback**: `data-count` 40531 → 41069; static fallbacks 40k / 40,000+ → 41k / 41,000+ on both pages (live GH API still overrides). **Hidden article count**: 241 → **245**.
+**Agentty section**: badge v0.2.10 → v0.4.9; "In-app browser" tile mentions the v0.3 code editor, "Plugins & session sync" tile mentions v0.4 multi-account (no label changes).
+**Breaking upstream change noted**: v5.8.0 removed the `oh-my-claude-sisyphus/team` MCP bridge (use the `team` skill / `omc team`). The site never referenced it.
+
+### New Resource Labels (4 added — all mirrored on `ko/index.html`)
+- `brunch_ainote_plugin_install_audit_ko` — Brunch / AINOTE (KO): superpowers·OMC install security audit (2026-11-15). Placed right after the velog card in the KO grid.
+- `devto_dedupedai_autopilot_feature` — DEV / dedupedai: Build a feature with one /autopilot command (2026-11-06)
+- `zenn_53able_omc_v55` — Zenn / 53able (JA): OMC deep-dive rewritten for v5.5.0 (updated 2026-09-30)
+- `note_kishida_ai_omc_19_agents` — note / AI駆動開発レポート (JA): long-form OMC essay (2026-05-15)
+
+### Bilingual note
+Every label above appears on both pages with the identical value.
+
+### Rejected during this pass
+- joseparreogarcia.substack.com agent-teams guide — generic, site already has ~15 agent-teams guides.
+- followagents.com, seeaifirst.com, claudepluginhub, claudemarketplaces, imaifox — directory/listing pages.
+- medium techtrends "Cut your Claude Code bill by up to 95%" — April 2026, not OMC-focused.
+- zhihu article — HTTP 403, unverifiable; CSDN/juejin pieces — undated / low quality.
+
+---
+
 ## 🆕 2026-11-03 Sync to v5.7.30
 
 Copy-only sync, no new GA labels.
