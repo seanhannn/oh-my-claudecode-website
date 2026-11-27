@@ -2,6 +2,16 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-11-27 Agentty v0.4.12 + 1 New Resource
+
+**Version**: no new OMC release since v5.8.9 (stars 41,084 — fallbacks 41k / 41,000+ kept). **Hidden article count**: 245 → **246**.
+**Agentty section**: badge v0.4.9 → **v0.4.12** on both pages (v0.4.10 rebindable shortcuts with a VS Code preset, v0.4.11 macOS update fix, v0.4.12 mini sidebar + plugin right-click menu). Tile copy unchanged.
+
+**New label** (same label on EN and KO):
+- `cmux_docs_omc_integration` — cmux Docs: "cmux omc" integration page — runs OMC teams through a tmux shim so worker panes and the HUD become native cmux splits (Nov 2026). EN links `/docs/…`, KO links `/ko/docs/…`. Hidden grid (EN) / curated grid (KO).
+
+**Rejected**: vibecodinghub.org/blog review (same publisher and content as the existing `vibecodinghub_omc_review` card); followagents.com, seeaifirst.com (directory listings).
+
 ## 🆕 2026-11-26 v5.8.9 Sync + 4 New Resources
 
 **Version**: v5.7.30 → **v5.8.9** (EN hero badge, KO hero + footer). Tagline: "Jev effort routing · pstack skill suites · Bedrock/Vertex model routing" (v5.8.0 effort routing + pstack suites; v5.8.8–5.8.9 Bedrock/Vertex named-model routing).
