@@ -2,6 +2,17 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-01 3 New Resources
+
+**Version**: no new OMC release since v5.8.9 (stars 41,141 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.12. **Hidden article count**: 246 → **249**.
+
+**New labels** (same label on EN and KO; hidden grid on EN, curated grid on KO):
+- `topdigg_omc_comprehensive_guide` — TopDigg: "oh-my-claudecode: A Comprehensive Guide…" — 19 agents, 3-tier model routing, skills, 5-stage Team Pipeline (Aug 2026).
+- `agentkit_goon_nguyen_omc_workflows` — AgentKit Blog / Goon Nguyen: "Oh My Claude Code: Mastering multi-agent development workflows", 18-min guide (Sep 2026).
+- `chihhung_omc_handbook_zh_tw` — Eric Cheng (TW): "oh-my-claudecode 教學手冊(完整版)", 7,500-word Traditional Chinese handbook on v4.15.1 (Jul 2026).
+
+**Rejected**: shipwithai.io/toolkit (tool directory with ratings); CSDN write-ups (undated / low quality, as before); x-cmd.com, tessl.io, skills.sh (install/registry listings).
+
 ## 🆕 2026-11-27 Agentty v0.4.12 + 1 New Resource
 
 **Version**: no new OMC release since v5.8.9 (stars 41,084 — fallbacks 41k / 41,000+ kept). **Hidden article count**: 245 → **246**.
