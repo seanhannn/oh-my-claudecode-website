@@ -2,6 +2,16 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-03 v5.8.10 Sync + 1 New Resource
+
+**Version**: v5.8.9 → **v5.8.10** (EN hero badge; KO hero + footer). Tagline: "Opt-in session & 5-hour limit guards · team workers on alternative providers · reframe skill" (KO: "opt-in 세션 & 5시간 한도 가드 · 다른 제공자로 팀 워커 실행 · reframe 스킬").
+**Counts**: `skills/` 84 → 85 (new `reframe`), still "80+" on the site; agents unchanged at 19. Stars 41,170 — fallbacks 41k / 41,000+ kept. Agentty still v0.4.12. **Hidden article count**: 249 → **250**.
+
+**New label** (same on EN and KO; hidden grid on EN, curated grid on KO):
+- `devgenius_ezekiel_njuguna_omc_workflow` — Medium / Dev Genius, Ezekiel Njuguna: "How to Build a Real Multi-Agent Engineering Workflow With oh-my-claudecode" (Apr 2026, members-only — marked on the card).
+
+**Rejected**: Qiita "oh-my-claudecode入門" (already on site as `qiita_backendnotes_omc_intro`); weihaoqu learnAIDoc wiki (personal notes, March data); clauder-navi.com (HTTP 403, unverifiable); juejin, x-cmd, tessl, skills.sh, claudepluginhub (low-quality or listings).
+
 ## 🆕 2026-12-01 3 New Resources
 
 **Version**: no new OMC release since v5.8.9 (stars 41,141 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.12. **Hidden article count**: 246 → **249**.
