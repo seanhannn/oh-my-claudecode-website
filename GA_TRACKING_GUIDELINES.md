@@ -2,6 +2,13 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-07 Agentty v0.4.13
+
+**Version**: no new OMC release since v5.8.10 (stars 41,240 — fallbacks 41k / 41,000+ kept). **Hidden article count** unchanged at 250. No new labels.
+**Agentty section**: badge v0.4.12 → **v0.4.13** on both pages (Remote mode over Tailscale, PR status on workspace cards, panes follow the agent's folder). Tile copy unchanged.
+
+**Rejected**: besthub.dev "Master Oh My Claude Code" (site unreachable — DNS/timeouts, unverifiable). Every other search hit (GPTers, cmaven, ice-ice-bear, a2a-mcp, Zenn yamitake/53able, Qiita y-morimatsu, note AIタロウ, Dev Genius, chihhung) is already on the site; the rest are forks or install/registry listings.
+
 ## 🆕 2026-12-03 v5.8.10 Sync + 1 New Resource
 
 **Version**: v5.8.9 → **v5.8.10** (EN hero badge; KO hero + footer). Tagline: "Opt-in session & 5-hour limit guards · team workers on alternative providers · reframe skill" (KO: "opt-in 세션 & 5시간 한도 가드 · 다른 제공자로 팀 워커 실행 · reframe 스킬").
