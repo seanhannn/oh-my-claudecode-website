@@ -2,6 +2,16 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-08 Agentty v0.4.15 + 1 New Resource
+
+**Version**: no new OMC release since v5.8.10 (stars 41,253 — fallbacks 41k / 41,000+ kept). **Hidden article count**: 250 → **251**.
+**Agentty section**: badge v0.4.13 → **v0.4.15** on both pages (Remote mode split tabs, remote branch menu, file drop/paste to the other computer, faster remote echo). Tile copy unchanged.
+
+**New label** (same on EN and KO; hidden grid on EN, curated grid on KO):
+- `seongokryu_oh_my_star_review` — Seongok Ryu's blog: "oh-my-* — When One AI Agent Isn't Enough, Build a Team", a 9-minute review of oh-my-claudecode / oh-my-codex / oh-my-gemini (Apr 2026). It finds the design sound and says OMC is overkill for single-file fixes but worth it for feature-level work.
+
+**Rejected**: slashdot.org software listing (directory); besthub.dev (still unreachable). Every other hit (note まさお, aiforautomation, aitoolly, zhcinstitute, Yuki Furuta DEV, TopDigg, AgentKit) is already on the site.
+
 ## 🆕 2026-12-07 Agentty v0.4.13
 
 **Version**: no new OMC release since v5.8.10 (stars 41,240 — fallbacks 41k / 41,000+ kept). **Hidden article count** unchanged at 250. No new labels.
