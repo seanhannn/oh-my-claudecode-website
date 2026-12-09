@@ -2,6 +2,15 @@
 
 This document outlines the Google Analytics implementation for the oh-my-claudecode website.
 
+## 🆕 2026-12-09 1 Restored Resource
+
+**Version**: no new OMC release since v5.8.10 (stars 41,266 — fallbacks 41k / 41,000+ kept); Agentty still v0.4.15. **Hidden article count**: 251 → **252**.
+
+**Restored label** (same on EN and KO; hidden grid on EN, curated grid on KO):
+- `medium_clairebluepark_migration` — Medium / ClairePark: "OpenCode에서 Oh My ClaudeCode로…" (Korean, Jan 2026, free to read). The label was first added in the v4.1.8 update, and the card was dropped in the editorial redesign (`50ef03b`). It now comes back under the same label so the GA history continues.
+
+**Rejected**: aboutcorelab.com/oh-my-claudecode (page removed — the site was relaunched); Threads @githubprojects post (social post, not an article). Every other hit (GPTers, brunch @ainote, TILNOTE, soliloquiess, jeongil.dev, ROBOCO, vibecodinghub, ice-ice-bear, Yuki Furuta DEV, note AIタロウ / まさお, a2a-mcp) is already on the site.
+
 ## 🆕 2026-12-08 Agentty v0.4.15 + 1 New Resource
 
 **Version**: no new OMC release since v5.8.10 (stars 41,253 — fallbacks 41k / 41,000+ kept). **Hidden article count**: 250 → **251**.
