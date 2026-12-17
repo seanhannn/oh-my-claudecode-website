@@ -108,16 +108,25 @@ The site is bilingual: `index.html` is English, `ko/index.html` is Korean. **Eve
 4. **Reuse the SAME GA tracking attributes** (`data-ga-category`, `data-ga-label`) as on the English page so analytics aggregate across both languages. Do NOT invent `_ko` label variants.
 5. **Leave hreflang/canonical and the `/ko/` ↔ `/` language toggle links intact.**
 
+### Step 4b: Sync Ukrainian Page (`uk/index.html`)
+
+`uk/index.html` is a full Ukrainian mirror of the English page: same sections and the same resource catalog (unlike the curated Korean grid). **Mirror every English change here too.**
+
+1. **Apply the identical structural changes** as in `index.html`, including every new resource card.
+2. **Translate user-facing copy to Ukrainian.** Keep code, agent/skill/command names, and URLs unchanged. In resource cards, translate the description, the date (`Mar 2026` → `бер. 2026`), and `By X` → `Автор: X`; keep the article title (`<h4>`) in its original language.
+3. **Reuse the SAME GA tracking attributes** as the English page. No `_uk` label variants.
+4. **Leave hreflang/canonical and the `/` ↔ `/ko/` ↔ `/uk/` language switch links intact.**
+
 ### Step 5: Verify & Deploy
 
 1. **Verify changes:**
-   - Check HTML syntax in BOTH `index.html` and `ko/index.html`
+   - Check HTML syntax in `index.html`, `ko/index.html`, and `uk/index.html`
    - Verify all links work
    - Confirm GA attributes are present and match across languages
 
 2. **Commit with descriptive message:**
    ```bash
-   git add index.html ko/index.html GA_TRACKING_GUIDELINES.md
+   git add index.html ko/index.html uk/index.html GA_TRACKING_GUIDELINES.md
    git commit -m "Update website with latest resources and features
 
    - [List specific changes]
@@ -188,6 +197,7 @@ The site is bilingual: `index.html` is English, `ko/index.html` is Korean. **Eve
 
 - ALWAYS apply GA tracking to new elements
 - ALWAYS mirror English changes into `ko/index.html` (translate copy, keep GA labels identical) — never ship the two pages out of sync
+- ALWAYS mirror English changes into `uk/index.html` too (full mirror incl. resource cards, GA labels identical)
 - ALWAYS update GA_TRACKING_GUIDELINES.md when adding new labels
 - ALWAYS commit and push to deploy
 - Check for duplicate resources before adding

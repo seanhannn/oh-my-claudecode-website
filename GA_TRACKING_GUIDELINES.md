@@ -1345,3 +1345,14 @@ Or add `?debug_mode=true` to the URL.
 ## Contact
 
 For questions about analytics implementation, contact the repository maintainers.
+
+---
+
+### Ukrainian page language switch (2026-12-17)
+
+`uk/index.html` is a Ukrainian mirror of the English page. Every `data-ga-label` on it is identical to `index.html`, except these new `language_switch` labels:
+
+- `en_to_uk` — EN header **UA** button
+- `ko_to_uk` — KO header **UA** button
+- `ko_footer_to_uk` — KO footer **Українська** link
+- `uk_to_en`, `uk_to_ko` — UK header **EN** / **KO** buttons
